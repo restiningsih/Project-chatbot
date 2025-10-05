@@ -1,0 +1,12 @@
+# Abaikan file berisi API Key
+.env
+
+# Abaikan file log
+*.log
+
+# Abaikan cache Python
+__pycache__/
+*.pyc
+
+# Abaikan environment virtualenv
+venv/
